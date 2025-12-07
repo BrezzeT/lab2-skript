@@ -1,0 +1,18 @@
+{
+  "name": "proxy-app",
+  "version": "1.0.0",
+  "description": "Proxy application for Lab 2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Іщенко Євгеній Романович, КІ-221",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "convict": "^6.2.4",
+    "dotenv": "^16.3.1"
+  }
+}
+
